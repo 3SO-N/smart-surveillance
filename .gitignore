@@ -1,0 +1,20 @@
+# Environment
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# YOLO model weights
+*.pt
+
+# Outputs (surveillance footage + personal data)
+outputs/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
